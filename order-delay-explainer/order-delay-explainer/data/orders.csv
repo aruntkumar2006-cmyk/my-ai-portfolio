@@ -1,0 +1,151 @@
+order_id,city,courier,order_date,promised_date,delivered_date,delay_reason
+ORD1001,Coimbatore,ParcelPro,2026-09-24,2026-09-27,2026-09-30,packing delayed at warehouse
+ORD1002,Coimbatore,ParcelPro,2026-11-01,2026-11-06,,system glitch missed pickup
+ORD1003,Mumbai,BlueKite,2026-11-06,2026-11-10,2026-11-14,system glitch missed pickup
+ORD1004,Pune,ParcelPro,2026-11-03,2026-11-07,2026-11-14,item out of stock at warehouse
+ORD1005,Pune,ParcelPro,2026-11-08,2026-11-13,2026-11-12,
+ORD1006,Pune,MetroDrop,2026-11-10,2026-11-13,2026-11-13,
+ORD1007,Mumbai,BlueKite,2026-11-03,2026-11-07,2026-11-05,
+ORD1008,Coimbatore,ZoomCart,2026-09-17,2026-09-23,2026-09-28,system glitch missed pickup
+ORD1009,Coimbatore,SwiftShip,2026-11-08,2026-11-13,2026-11-11,
+ORD1010,Bengaluru,BlueKite,2026-09-20,2026-09-26,2026-09-25,
+ORD1011,Chennai,BlueKite,2026-09-27,2026-10-03,2026-10-03,
+ORD1012,Kolkata,BlueKite,2026-11-01,2026-11-07,2026-11-07,
+ORD1013,Delhi,BlueKite,2026-10-05,2026-10-11,2026-10-16,system glitch missed pickup
+ORD1014,Chennai,ZoomCart,2026-09-17,2026-09-23,2026-09-23,
+ORD1015,Chennai,ZoomCart,2026-11-18,2026-11-24,2026-11-22,
+ORD1016,Chennai,ZoomCart,2026-11-10,2026-11-13,2026-11-11,
+ORD1017,Coimbatore,MetroDrop,2026-10-22,2026-10-28,2026-10-28,
+ORD1018,Hyderabad,ParcelPro,2026-09-29,2026-10-03,2026-10-02,
+ORD1019,Bengaluru,ParcelPro,2026-11-03,2026-11-06,2026-11-06,
+ORD1020,Mumbai,ParcelPro,2026-11-07,2026-11-11,2026-11-11,
+ORD1021,Hyderabad,ParcelPro,2026-11-13,2026-11-17,,sorting hub backlog
+ORD1022,Pune,ParcelPro,2026-10-13,2026-10-16,2026-10-14,
+ORD1023,Kolkata,ZoomCart,2026-10-23,2026-10-30,2026-10-30,
+ORD1024,Chennai,ZoomCart,2026-10-05,2026-10-11,,festival sale volume spike
+ORD1025,Delhi,BlueKite,2026-10-07,2026-10-11,2026-10-09,
+ORD1026,Delhi,ParcelPro,2026-09-12,2026-09-15,2026-09-13,
+ORD1027,Bengaluru,BlueKite,2026-11-07,2026-11-14,2026-11-12,
+ORD1028,Bengaluru,BlueKite,2026-10-11,2026-10-15,2026-10-13,
+ORD1029,Kolkata,MetroDrop,2026-11-07,2026-11-14,2026-11-12,
+ORD1030,Mumbai,BlueKite,2026-09-03,2026-09-10,2026-09-16,item out of stock at warehouse
+ORD1031,Chennai,ParcelPro,2026-09-09,2026-09-16,,wrong pincode on label
+ORD1032,Hyderabad,BlueKite,2026-10-11,2026-10-14,2026-10-12,
+ORD1033,Kolkata,ZoomCart,2026-10-06,2026-10-09,,item out of stock at warehouse
+ORD1034,Mumbai,ZoomCart,2026-11-03,2026-11-10,2026-11-16,heavy rain flooded route
+ORD1035,Coimbatore,ParcelPro,2026-11-04,2026-11-07,2026-11-06,
+ORD1036,Mumbai,ZoomCart,2026-11-19,2026-11-22,2026-11-22,
+ORD1037,Pune,BlueKite,2026-09-03,2026-09-07,2026-09-10,cyclone alert at hub
+ORD1038,Mumbai,MetroDrop,2026-09-04,2026-09-10,2026-09-18,system glitch missed pickup
+ORD1039,Coimbatore,ParcelPro,2026-09-27,2026-10-01,2026-09-29,
+ORD1040,Mumbai,MetroDrop,2026-10-09,2026-10-13,2026-10-12,
+ORD1041,Pune,ParcelPro,2026-11-10,2026-11-17,2026-11-19,rider shortage
+ORD1042,Kolkata,SwiftShip,2026-11-19,2026-11-23,2026-11-27,festival sale volume spike
+ORD1043,Bengaluru,ParcelPro,2026-11-01,2026-11-04,,sorting hub backlog
+ORD1044,Chennai,ParcelPro,2026-10-15,2026-10-19,2026-10-22,road blocked traffic jam
+ORD1045,Chennai,ZoomCart,2026-10-15,2026-10-19,2026-10-25,wrong pincode on label
+ORD1046,Mumbai,BlueKite,2026-09-20,2026-09-23,2026-09-29,system glitch missed pickup
+ORD1047,Delhi,ParcelPro,2026-11-06,2026-11-13,2026-11-21,sorting hub backlog
+ORD1048,Kolkata,ParcelPro,2026-10-18,2026-10-24,2026-10-24,
+ORD1049,Hyderabad,BlueKite,2026-10-06,2026-10-12,2026-10-12,
+ORD1050,Mumbai,MetroDrop,2026-10-30,2026-11-04,2026-11-10,festival sale volume spike
+ORD1051,Pune,BlueKite,2026-10-04,2026-10-10,2026-10-14,heavy rain flooded route
+ORD1052,Bengaluru,ParcelPro,2026-10-21,2026-10-24,2026-10-31,reason not recorded
+ORD1053,Delhi,MetroDrop,2026-09-09,2026-09-15,2026-09-15,
+ORD1054,Kolkata,ZoomCart,2026-10-25,2026-10-30,2026-10-30,
+ORD1055,Kolkata,ParcelPro,2026-09-29,2026-10-02,2026-09-30,
+ORD1056,Delhi,ZoomCart,2026-10-16,2026-10-21,2026-10-26,customer phone unreachable
+ORD1057,Delhi,SwiftShip,2026-09-23,2026-09-26,2026-09-26,
+ORD1058,Delhi,ZoomCart,2026-10-20,2026-10-24,2026-10-24,
+ORD1059,Delhi,BlueKite,2026-10-31,2026-11-05,2026-11-04,
+ORD1060,Mumbai,MetroDrop,2026-09-29,2026-10-04,2026-10-04,
+ORD1061,Delhi,ParcelPro,2026-09-16,2026-09-22,2026-09-23,customer phone unreachable
+ORD1062,Hyderabad,BlueKite,2026-09-12,2026-09-19,2026-09-19,
+ORD1063,Hyderabad,MetroDrop,2026-09-01,2026-09-08,2026-09-08,
+ORD1064,Mumbai,MetroDrop,2026-11-12,2026-11-16,2026-11-15,
+ORD1065,Kolkata,MetroDrop,2026-09-18,2026-09-25,2026-09-23,
+ORD1066,Delhi,MetroDrop,2026-09-27,2026-10-03,2026-10-01,
+ORD1067,Bengaluru,SwiftShip,2026-09-08,2026-09-14,2026-09-13,
+ORD1068,Pune,ZoomCart,2026-09-21,2026-09-24,2026-09-23,
+ORD1069,Chennai,SwiftShip,2026-09-15,2026-09-18,2026-09-23,sorting hub backlog
+ORD1070,Hyderabad,ParcelPro,2026-10-29,2026-11-05,2026-11-07,festival sale volume spike
+ORD1071,Kolkata,SwiftShip,2026-09-30,2026-10-07,2026-10-06,
+ORD1072,Mumbai,ZoomCart,2026-11-07,2026-11-12,2026-11-20,wrong pincode on label
+ORD1073,Delhi,SwiftShip,2026-09-15,2026-09-21,2026-09-21,
+ORD1074,Chennai,ParcelPro,2026-10-05,2026-10-09,2026-10-08,
+ORD1075,Hyderabad,BlueKite,2026-09-27,2026-10-03,2026-10-01,
+ORD1076,Mumbai,SwiftShip,2026-10-30,2026-11-06,2026-11-11,sorting hub backlog
+ORD1077,Kolkata,MetroDrop,2026-11-04,2026-11-08,2026-11-07,
+ORD1078,Coimbatore,MetroDrop,2026-10-01,2026-10-06,2026-10-06,
+ORD1079,Kolkata,BlueKite,2026-10-25,2026-11-01,2026-10-31,
+ORD1080,Mumbai,MetroDrop,2026-09-21,2026-09-28,2026-09-26,
+ORD1081,Pune,SwiftShip,2026-10-01,2026-10-04,,system glitch missed pickup
+ORD1082,Kolkata,SwiftShip,2026-10-02,2026-10-09,2026-10-08,
+ORD1083,Pune,SwiftShip,2026-09-06,2026-09-13,2026-09-12,
+ORD1084,Bengaluru,BlueKite,2026-10-01,2026-10-08,2026-10-08,
+ORD1085,Delhi,SwiftShip,2026-10-01,2026-10-05,2026-10-04,
+ORD1086,Coimbatore,BlueKite,2026-10-21,2026-10-25,2026-10-25,
+ORD1087,Pune,MetroDrop,2026-09-20,2026-09-23,2026-09-22,
+ORD1088,Kolkata,ZoomCart,2026-10-03,2026-10-10,2026-10-18,cyclone alert at hub
+ORD1089,Pune,MetroDrop,2026-11-09,2026-11-16,2026-11-14,
+ORD1090,Hyderabad,MetroDrop,2026-10-25,2026-10-31,2026-10-29,
+ORD1091,Chennai,BlueKite,2026-11-05,2026-11-10,2026-11-10,
+ORD1092,Chennai,MetroDrop,2026-10-18,2026-10-23,2026-10-23,
+ORD1093,Mumbai,SwiftShip,2026-09-07,2026-09-11,2026-09-10,
+ORD1094,Chennai,ParcelPro,2026-09-22,2026-09-25,2026-10-03,rider shortage
+ORD1095,Chennai,BlueKite,2026-10-02,2026-10-08,2026-10-08,
+ORD1096,Chennai,SwiftShip,2026-10-09,2026-10-15,2026-10-13,
+ORD1097,Delhi,ZoomCart,2026-09-05,2026-09-09,2026-09-08,
+ORD1098,Mumbai,ZoomCart,2026-10-26,2026-10-29,2026-10-28,
+ORD1099,Pune,ParcelPro,2026-10-25,2026-10-31,,rider shortage
+ORD1100,Kolkata,SwiftShip,2026-09-06,2026-09-13,2026-09-13,
+ORD1101,Bengaluru,SwiftShip,2026-10-13,2026-10-17,2026-10-17,
+ORD1102,Pune,MetroDrop,2026-09-02,2026-09-05,2026-09-05,
+ORD1103,Chennai,ZoomCart,2026-09-24,2026-09-30,2026-09-28,
+ORD1104,Hyderabad,MetroDrop,2026-09-27,2026-10-04,2026-10-02,
+ORD1105,Mumbai,ZoomCart,2026-10-18,2026-10-22,2026-10-22,
+ORD1106,Delhi,BlueKite,2026-09-20,2026-09-27,2026-09-25,
+ORD1107,Mumbai,SwiftShip,2026-11-15,2026-11-21,2026-11-21,
+ORD1108,Pune,MetroDrop,2026-11-06,2026-11-11,2026-11-09,
+ORD1109,Chennai,SwiftShip,2026-09-23,2026-09-30,,festival sale volume spike
+ORD1110,Bengaluru,ZoomCart,2026-09-09,2026-09-15,2026-09-13,
+ORD1111,Bengaluru,BlueKite,2026-09-07,2026-09-10,2026-09-08,
+ORD1112,Bengaluru,BlueKite,2026-09-03,2026-09-10,2026-09-16,rider shortage
+ORD1113,Kolkata,ZoomCart,2026-10-14,2026-10-18,2026-10-20,rider shortage
+ORD1114,Hyderabad,ParcelPro,2026-10-30,2026-11-05,2026-11-03,
+ORD1115,Mumbai,BlueKite,2026-09-11,2026-09-18,,heavy rain flooded route
+ORD1116,Chennai,MetroDrop,2026-10-05,2026-10-11,2026-10-11,
+ORD1117,Chennai,MetroDrop,2026-09-13,2026-09-17,2026-09-18,customer phone unreachable
+ORD1118,Coimbatore,ParcelPro,2026-10-09,2026-10-12,2026-10-18,sorting hub backlog
+ORD1119,Pune,SwiftShip,2026-10-04,2026-10-09,2026-10-09,
+ORD1120,Pune,SwiftShip,2026-09-09,2026-09-16,2026-09-15,
+ORD1121,Delhi,SwiftShip,2026-11-19,2026-11-24,2026-11-24,
+ORD1122,Mumbai,SwiftShip,2026-09-27,2026-09-30,2026-09-30,
+ORD1123,Hyderabad,ParcelPro,2026-10-08,2026-10-14,2026-10-13,
+ORD1124,Mumbai,SwiftShip,2026-10-20,2026-10-26,2026-10-26,
+ORD1125,Hyderabad,SwiftShip,2026-09-15,2026-09-20,2026-09-21,system glitch missed pickup
+ORD1126,Chennai,ZoomCart,2026-10-19,2026-10-25,2026-10-24,
+ORD1127,Hyderabad,SwiftShip,2026-10-07,2026-10-14,2026-10-14,
+ORD1128,Bengaluru,SwiftShip,2026-10-29,2026-11-05,2026-11-05,
+ORD1129,Hyderabad,MetroDrop,2026-10-30,2026-11-03,2026-11-02,
+ORD1130,Pune,ParcelPro,2026-10-10,2026-10-17,2026-10-16,
+ORD1131,Pune,BlueKite,2026-11-04,2026-11-09,2026-11-13,reason not recorded
+ORD1132,Delhi,ZoomCart,2026-11-08,2026-11-14,2026-11-21,festival sale volume spike
+ORD1133,Kolkata,ParcelPro,2026-09-09,2026-09-15,2026-09-19,cyclone alert at hub
+ORD1134,Kolkata,SwiftShip,2026-10-05,2026-10-10,2026-10-08,
+ORD1135,Pune,BlueKite,2026-10-21,2026-10-25,2026-10-25,
+ORD1136,Chennai,ParcelPro,2026-10-30,2026-11-04,2026-11-09,customer phone unreachable
+ORD1137,Kolkata,BlueKite,2026-10-25,2026-10-28,2026-10-28,
+ORD1138,Mumbai,SwiftShip,2026-09-12,2026-09-19,2026-09-19,
+ORD1139,Hyderabad,MetroDrop,2026-09-13,2026-09-16,2026-09-22,system glitch missed pickup
+ORD1140,Chennai,MetroDrop,2026-11-19,2026-11-25,2026-11-23,
+ORD1141,Mumbai,SwiftShip,2026-11-18,2026-11-25,2026-11-28,festival sale volume spike
+ORD1142,Hyderabad,SwiftShip,2026-09-15,2026-09-18,2026-09-17,
+ORD1143,Delhi,SwiftShip,2026-09-05,2026-09-08,2026-09-08,
+ORD1144,Kolkata,ParcelPro,2026-10-08,2026-10-13,2026-10-12,
+ORD1145,Kolkata,ZoomCart,2026-10-24,2026-10-31,2026-10-30,
+ORD1146,Delhi,MetroDrop,2026-10-23,2026-10-27,2026-10-27,
+ORD1147,Hyderabad,SwiftShip,2026-12-05,2026-12-28,,
+ORD1148,Coimbatore,BlueKite,2026-12-05,2026-12-28,,
+ORD1149,Delhi,ParcelPro,2026-12-05,2026-12-28,,
+ORD1150,Chennai,ZoomCart,2026-12-05,2026-12-28,,
