@@ -62,7 +62,8 @@ The one change: v2 adds an explicit list of forbidden words.
 
 
 https://github.com/user-attachments/assets/1698afae-2520-41eb-8664-03a66e8c4b12
-
+-link
+https://my-ai-portfolio-enhufsbxpcyk56af3el48d.streamlit.app/
 
 
 
